@@ -1,0 +1,47 @@
+# Unreal build products and caches at any depth, including Plugins/
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+.vscode/
+.vsconfig.bak
+.vsidx/
+*.sln
+*.slnx
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln.DotSettings.user
+*.code-workspace
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+*.csproj.user
+*.csproj.DotSettings.user
+/.vsconfig
+/.cache/
+/.clangd/
+/compile_commands.json
+/Makefile
+/CMakeLists.txt
+/*.sln.DotSettings
+/ScriptAssemblies/
+/StagedBuilds/
+Build/*/FileOpenOrder/
+Content/Developers/*/Collections/
+Content/Developers/*/Saved/
+Content/AssetPacks/
+Content/MTF_Environment/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+# Keep Config, Source, Content (including Materials), plugin resources
+# and descriptors, Build icons, and third-party libraries by default.
